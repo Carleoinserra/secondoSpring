@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile</title>
+	<style>
+	
+	img {
+		width: 200px;
+		height: 130px;
+		
+		
+	}
+	
+	 </style>
+	
+	
+	
+</head>
+<body>
+	<ul>
+	    <li th:each="item : ${lista}">Elemento: <span th:text="${item.getNome()}"></span>
+		
+			<img th:src="${item.getUrl()}">
+		
+		</li>
+	</ul>
+	<form action="/corsoJava" method="get">
+	<input type ="submit" value="Vai a corso">
+    </form>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile</title>
+</head>
+<body>
+    <h1>User Profile</h1>
+    <p>Username: 
+<span th:text="${nome}"></span></p>
+
+<form action="/addPersona" method="post">
+	
+	Inserisci il nome <input type = "text" name  = "nome">
+	<br>
+	<br>
+	Inserisci la mansione <input type = "text" name  = "mansione">
+	<br>
+		<br>
+		Inserisci lo stipendio <input type = "number" name  = "stipendio">
+		<br>
+				<br>
+				Inserisci la url <input type = "text" name  = "url">
+	
+	<br>
+	
+	<input type="submit" value = "aggiungiPersona">
+	
+
+	
+	
+	</form>
+<hr>
+
+<form action="/" method="get">
+	<input type ="submit" value="Vai a hello">
+	
+    </form>
+    
+</body>
+</html>

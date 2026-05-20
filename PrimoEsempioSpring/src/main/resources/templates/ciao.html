@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile</title>
+	<style>
+	
+	img {
+		width: 200px;
+		height: 130px;
+		
+		
+	}
+	
+	 </style>
+	
+	
+	
+</head>
+<body>
+	
+	<h3>Hai aggiunto: <span th:text="${p1}"></span></h3>
+	<hr>
+	<form action="/corsoJava" method="get">
+	<input type ="submit" value="Vai a corso">
+    </form>
+	<hr>
+	<form action="/" method="get">
+		<input type ="submit" value="Vai a hello">
+		
+	    </form>
+</body>
+</html>
